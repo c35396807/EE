@@ -1,0 +1,6 @@
+{
+  "name": "教育訓練系統 (ASP.NET VB.NET WebForm)",
+  "description": "遵循ASP.NET VB.NET架構規範的企業教育訓練管理系統，具備頂部固定500x81 Logo、水平雙層自動下拉選單、各功能獨立.aspx與.vb程式、條碼簽到、四級簽核作業、滿意度統計與PDF產出",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
